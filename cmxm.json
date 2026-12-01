@@ -1,7 +1,7 @@
 {
-  "version": "1.2.16",
-  "download_url": "https://github.com/StenoChey/POPIA-updates/releases/download/v1.2.16/cmxm-cookie-consent-v1.2.16.zip",
+  "version": "1.2.18",
+  "download_url": "https://github.com/StenoChey/POPIA-updates/releases/download/v1.2.18/cmxm-cookie-consent-v1.2.18.zip",
   "homepage": "https://cheymaxim.co.za",
   "description": "POPIA-first cookie consent and tracking management for WordPress.",
-  "changelog": "<h4>1.2.16</h4><ul><li>Added optional website blocking until a consent decision is made, disabled by default.</li><li>Added Privacy and Cookie Policy page exemptions.</li><li>Changed GTM and GA4 to Basic Consent Mode, withholding scripts until required consent is granted.</li><li>Preserves existing settings, consent cookies and logs.</li></ul>"
+  "changelog": "<h4>1.2.18 — Microsoft Clarity Integration</h4><ul><li>Added native Microsoft Clarity Project ID integration.</li><li>Improved automatic Clarity detection.</li><li>Added Microsoft Clarity Consent API v2 support.</li><li>Added strict consent blocking and external GTM integration mode.</li><li>Improved duplicate prevention and cookie cleanup.</li><li>Preserves existing settings, consent logs and automatic updates.</li></ul>"
 }
