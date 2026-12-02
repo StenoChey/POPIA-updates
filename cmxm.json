@@ -1,6 +1,6 @@
 {
   "version": "1.2.20",
-"download_url": "https://github.com/StenoChey/POPIA-updates/releases/download/v1.2.20/cmxm-cookie-consent-v1.2.20.zip"
+"download_url": "https://github.com/StenoChey/POPIA-updates/releases/download/v1.2.20/cmxm-cookie-consent-v1.2.20.zip",
   "homepage": "https://cheymaxim.co.za",
   "description": "POPIA-first cookie consent and tracking management for WordPress.",
   "changelog": "<h4>1.2.19 - Update Reliability</h4><ul><li>Simplified release URL validation.</li><li>Manual update checks.</li><li>Improved cache handling.</li><li>Visible update diagnostics.</li><li>Existing consent functionality and settings retained.</li></ul>"
